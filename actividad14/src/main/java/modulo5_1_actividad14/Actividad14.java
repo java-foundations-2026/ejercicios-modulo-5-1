@@ -5,5 +5,14 @@ public class Actividad14 {
     int first = 12;
     int second = 7;
     // TODO: compara ambos valores.
+    if (first > second) {
+    	System.out.println(first + " es mayor que " + second);
+    }
+    else if (first == second) {
+    	System.out.println(first + " es ugual que " + second);
+    }
+    else {
+    	System.out.println(first + " es minor que " + second);
+    }
   }
 }
