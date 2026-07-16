@@ -4,5 +4,12 @@ public class Actividad11 {
   public static void main(String[] args) {
     double temperature = 30.5;
     // TODO: calcula forecast.
+    
+    if(temperature >= 30.5) {
+    	System.out.println("Forecast: SNOW");
+    }else {
+    	System.out.println("Forecast: RAIN");
+    }
+    
   }
 }
